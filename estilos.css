@@ -1,0 +1,386 @@
+
+/* CSS Document */
+/* ESTETICAT | GAMING Y ENTRETENIMIENTO */
+
+
+/* CONFIGURACION GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #100d19;
+    color: #f5efff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* ENCABEZADO */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-width: 1000px;
+    height: 78px;
+    background: #211630;
+    z-index: 10;
+    text-align: center;
+    border-bottom: 2px solid #b77aff;
+    padding: 18px;
+}
+
+
+/* LOGO */
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #e4baff;
+    text-decoration: none;
+    margin-right: 35px;
+}
+
+
+/* MENU DE NAVEGACION */
+
+nav {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: background .3s, transform .3s;
+}
+
+nav a:hover {
+    background: #7742b3;
+    transform: translateY(-3px);
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+#contenedor {
+    width: 1000px;
+    margin: 100px auto 25px;
+    background: #1c1429;
+    position: relative;
+}
+
+
+/* SECCIONES */
+
+section {
+    padding: 32px;
+    scroll-margin-top: 85px;
+    border-bottom: 1px solid #4d3767;
+}
+
+
+/* TIPOGRAFIAS Y TITULOS */
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    color: #e4baff;
+}
+
+h2 {
+    font-family: Trebuchet MS, sans-serif;
+    font-size: 32px;
+    color: #d9a9ff;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-family: Verdana, sans-serif;
+    color: #e5c9ff;
+    margin: 10px 0;
+}
+
+p {
+    margin: 10px 0;
+}
+
+a {
+    color: #e2baff;
+}
+
+
+/* SECCION 1 - SLIDER DE IMAGENES */
+
+.slider {
+    width: 936px;
+    height: 356px;
+    overflow: hidden;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+.pista {
+    width: 6552px;
+    font-size: 0;
+    animation: slider 30s infinite;
+}
+
+.pista img {
+    width: 936px;
+    height: 356px;
+    display: inline-block;
+    object-fit: cover;
+}
+
+
+/* ANIMACION DEL SLIDER */
+
+@keyframes slider {
+
+    0%, 13% {
+        transform: translateX(0);
+    }
+
+    16.66%, 29% {
+        transform: translateX(-936px);
+    }
+
+    33.33%, 46% {
+        transform: translateX(-1872px);
+    }
+
+    50%, 63% {
+        transform: translateX(-2808px);
+    }
+
+    66.66%, 79% {
+        transform: translateX(-3744px);
+    }
+
+    83.33%, 96% {
+        transform: translateX(-4680px);
+    }
+
+    100% {
+        transform: translateX(-5616px);
+    }
+
+}
+
+
+/* PAUSAR SLIDER CON EL CURSOR */
+
+.slider:hover .pista {
+    animation-play-state: paused;
+}
+
+
+/* ANUNCIO PUBLICITARIO GIF */
+
+.anuncio {
+    width: 100%;
+    display: block;
+}
+
+
+/* SECCION 2 - MISION, VISION Y VALORES */
+/* SECCION 3 - GALERIA DE VIDEOJUEGOS */
+
+.caja, .producto {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    margin: 1.4%;
+    padding: 15px;
+    background: #302143;
+    border: 1px solid #67458d;
+    border-radius: 10px;
+    transition: transform .3s, box-shadow .3s;
+}
+
+
+/* TRANSICION Y TRANSFORMACION DE CAJAS */
+
+.caja:hover, .producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #0008;
+}
+
+
+/* IMAGENES DE LA GALERIA */
+
+.producto img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    transition: filter .3s;
+}
+
+.producto img:hover {
+    filter: brightness(1.25);
+}
+
+
+/* VIDEO DE YOUTUBE */
+
+.video {
+    width: 100%;
+    height: 470px;
+    border: 0;
+}
+
+
+/* SECCION 4 - CONTACTO */
+
+.mitad {
+    display: inline-block;
+    width: 47%;
+    margin: 1%;
+    vertical-align: top;
+}
+
+
+/* MAPA DE GOOGLE MAPS */
+
+.mapa {
+    width: 100%;
+    height: 320px;
+    border: 0;
+}
+
+
+/* FORMULARIO DE CONTACTO */
+
+label {
+    display: block;
+    margin: 8px 0;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background: #130e20;
+    color: white;
+    border: 1px solid #a477d0;
+    border-radius: 5px;
+    font: inherit;
+}
+
+textarea {
+    height: 100px;
+}
+
+
+/* BOTONES DEL FORMULARIO Y DISCORD */
+
+button, .boton {
+    display: inline-block;
+    background: #7042a5;
+    color: white;
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background .3s, transform .3s;
+}
+
+
+/* TRANSFORMACION DE BOTONES */
+
+button:hover, .boton:hover {
+    background: #955bd4;
+    transform: scale(1.04);
+}
+
+
+/* REDES SOCIALES FLOTANTES */
+
+.redes {
+    position: fixed;
+    right: 12px;
+    top: 40%;
+    z-index: 20;
+}
+
+
+/* BOTONES DE INSTAGRAM, TIKTOK Y YOUTUBE */
+
+.redes a {
+    display: block;
+    width: 46px;
+    height: 46px;
+    text-align: center;
+    line-height: 46px;
+    margin: 8px 0;
+    background: #7042a5;
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
+    font-weight: bold;
+    animation: flotar 3s ease-in-out infinite;
+    transition: background .3s;
+}
+
+.redes a:hover {
+    background: #c64a9a;
+}
+
+
+/* ANIMACION DE LAS REDES SOCIALES */
+
+@keyframes flotar {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+
+/* PIE DE PAGINA - FOOTER */
+
+footer {
+    text-align: center;
+    background: #211630;
+    padding: 22px;
+}
+
+
+/* ESTILOS ORIGINALES DE DISCORD */
+
+.discord {
+    background: #242544;
+}
+
+.discord h1 {
+    font-family: Verdana, sans-serif;
+    color: #aab0ff;
+}
+
+.banner {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.discord .boton {
+    background: #5865f2;
+}

@@ -1,0 +1,297 @@
+/* CSS Document */
+/* Estilos exclusivos de Gucci Town */
+
+
+/* DESPLAZAMIENTO SUAVE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* CUERPO DE LA PAGINA */
+
+body.gucci {
+    margin: 0;
+    background: #1e1f22;
+    color: #f2f3f5;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ENCABEZADO */
+
+.gucci .gt-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: auto;
+    height: auto;
+    padding: 20px;
+    background: #111214;
+    text-align: center;
+}
+
+
+/* LOGO GUCCI TOWN */
+
+.gucci .gt-logo {
+    font-family: Impact, sans-serif;
+    font-size: 34px;
+    letter-spacing: 2px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 25px;
+}
+
+.gt-logo span {
+    color: #949cf7;
+}
+
+
+/* MENU DE NAVEGACION */
+
+.gt-header nav {
+    display: inline-block;
+    position: static;
+    width: auto;
+    height: auto;
+    background: transparent;
+}
+
+.gt-header nav a {
+    display: inline-block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    font-family: Verdana, sans-serif;
+    font-size: 14px;
+    transition: color .3s, background .3s;
+}
+
+.gt-header nav a:hover {
+    background: #5865f2;
+    border-radius: 6px;
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.gt-main {
+    width: 1000px;
+    margin: 25px auto;
+}
+
+
+/* PORTADA PRINCIPAL */
+
+.gt-hero {
+    text-align: center;
+    background: #2b2d31;
+    padding-bottom: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+/* IMAGEN PRINCIPAL */
+
+.gt-hero img {
+    width: 100%;
+    display: block;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.gt-hero h1 {
+    font-family: Impact, sans-serif;
+    font-size: 38px;
+    margin: 24px 0;
+}
+
+
+/* BOTON DE INVITACION A DISCORD */
+
+.gt-button {
+    display: inline-block;
+    background: #5865f2;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform .3s, background .3s;
+}
+
+
+/* TRANSFORMACION DEL BOTON */
+
+.gt-button:hover {
+    transform: scale(1.06);
+    background: #4752c4;
+}
+
+
+/* SECCIONES DE CONTENIDO */
+/* COMUNIDAD, ANIME, KPOP Y VIDEOJUEGOS */
+
+.gt-section {
+    background: #2b2d31;
+    margin: 24px 0;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #5865f2;
+    scroll-margin-top: 110px;
+    overflow: hidden;
+}
+
+
+/* TITULOS DE LAS SECCIONES */
+
+.gt-section h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #b5bcff;
+    margin-bottom: 15px;
+}
+
+
+/* PARRAFOS DE LAS SECCIONES */
+
+.gt-section p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 12px 0;
+}
+
+
+/* ENLACES DE LAS SECCIONES */
+
+.gt-section a:not(.gt-button) {
+    color: #b5bcff;
+}
+
+
+/* IMAGENES DE LAS SECCIONES */
+
+.gt-photo {
+    float: right;
+    width: 260px;
+    margin: 0 0 15px 24px;
+    border-radius: 8px;
+    transition: transform .3s;
+}
+
+
+/* TRANSICION Y TRANSFORMACION DE IMAGENES */
+
+.gt-photo:hover {
+    transform: scale(1.04);
+}
+
+
+/* SECCION PARA UNIRSE A LA COMUNIDAD */
+
+.gt-join {
+    text-align: center;
+}
+
+
+/* REDES SOCIALES FLOTANTES */
+
+.gt-social {
+    position: fixed;
+    right: 12px;
+    top: 35%;
+    z-index: 20;
+    width: auto;
+    height: auto;
+    background: transparent;
+}
+
+
+/* BOTONES DE REDES SOCIALES */
+
+.gt-social a {
+    display: block;
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    background: #5865f2;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform .3s;
+}
+
+
+/* MOVIMIENTO DE LAS REDES SOCIALES */
+
+.gt-social a:hover {
+    transform: translateX(-6px);
+}
+
+
+/* PIE DE PAGINA - FOOTER */
+
+.gucci .gt-footer {
+    position: relative;
+    width: auto;
+    height: auto;
+    background: #111214;
+    padding: 30px 90px 30px 40px;
+    text-align: center;
+}
+
+
+/* ENLACES DEL FOOTER */
+
+.gt-footer a {
+    color: #b5bcff;
+    text-decoration: none;
+}
+
+
+/* FRASE MOTIVADORA DEL FOOTER */
+
+.gt-footer p {
+    margin: 18px 0;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+
+/* FLECHA PARA REGRESAR ARRIBA */
+
+.gt-up {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    background: #5865f2;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 50%;
+    font-size: 28px;
+    animation: gt-flotar 2s infinite;
+}
+
+
+/* ANIMACION DE LA FLECHA */
+
+@keyframes gt-flotar {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
